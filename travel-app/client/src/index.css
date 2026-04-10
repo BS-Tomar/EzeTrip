@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
+  background: #060e18;
+  color: #e8dfd0;
+}
+
+/* Subtle selection styling for dark UI */
+::selection {
+  background: rgba(201, 168, 76, 0.25);
+}

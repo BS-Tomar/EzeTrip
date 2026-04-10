@@ -1,0 +1,11 @@
+node_modules
+.DS_Store
+
+.env
+
+client/dist
+client/.env
+
+server/.env
+server/data/data.json
+
